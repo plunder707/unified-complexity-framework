@@ -4,7 +4,7 @@
 
 Each data sample gets assigned a complex number Φ(x) whose **magnitude |Φ|** quantifies how informationally complex that sample is, and whose **phase arg(Φ)** identifies *what kind* of complexity it has. Sort your training set by |Φ| and you have a principled curriculum.
 
-> **Author:** Andrew Scott Gracey — Independent Researcher — bigpunk2@gmail.com
+> **Author:** Andrew Scott Gracey — Independent Researcher
 > **Paper:** *Unified Complexity Framework: A Cross-Domain Approach to Data Complexity and Curriculum Learning* — [arXiv link coming]
 > **License:** AGPL-3.0. Commercial licensing: bigpunk2@gmail.com
 
@@ -25,7 +25,7 @@ Three domain-adaptive components, assembled as a **vector sum in the complex pla
 
 **Why complex numbers?** Two samples can have identical |Φ| but different phases — they are equally complex, but for structurally different reasons. A financial time series and an ECG signal may have the same complexity magnitude but completely different phase signatures, reflecting different underlying structure. Treating them identically loses information that a good curriculum can exploit.
 
-**Why a vector sum?** In v1, N was a real scalar addition, so it always pushed Φ rightward regardless of its character. Now each component contributes at its own angle, and the components can reinforce or partially cancel depending on whether the sample is complex in consistent or contradictory ways.
+**Why a vector sum?** In the first version, N was a real scalar addition, so it always pushed Φ rightward regardless of its character. Now each component contributes at its own angle, and the components can reinforce or partially cancel depending on whether the sample is complex in consistent or contradictory ways.
 
 ---
 
@@ -36,7 +36,7 @@ pip install -r requirements.txt
 python3 smoke_test.py
 ```
 
-Expected output (all 6 tests should show ✓):
+Expected output (all 6 tests should pass with checks):
 
 ```
 ========================================================
